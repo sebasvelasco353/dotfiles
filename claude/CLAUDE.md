@@ -160,10 +160,6 @@ a time, one question at a time.
 
 ---
 
-### Active Projects
-
----
-
 ## Keeping this file current
 
 Update this file when a project's focus shifts, you start or finish something, your

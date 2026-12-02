@@ -40,7 +40,7 @@ autoload -Uz compinit && compinit
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'
 
 # Aliases
-alias sf='nvim $(fzf --preview "bat --style=numbers --color=always {}")' # Search for a file and open in nvim
+alias sf='code $(fzf --preview "bat --style=numbers --color=always {}")' # Search for a file and open in nvim
 alias ls='ls -l -G'
 
 # functions
@@ -55,7 +55,7 @@ sif() { # search file contents with ripgrep + fzf (live, literal, recursive, cas
         --preview "bat --style=numbers --color=always --highlight-line {2} {1}" \
         --preview-window "+{2}-/2"
   )
-  [ -n "$result" ] && nvim "$(echo "$result" | cut -d: -f1)"
+  [ -n "$result" ] && code "$(echo "$result" | cut -d: -f1)"
 }
 
 # Exports
