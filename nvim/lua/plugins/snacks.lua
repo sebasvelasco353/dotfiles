@@ -3,7 +3,12 @@ return {
   opts = {
     terminal = {
       win = {
+        title = " Terminal ",
+        title_pos = "center",
         position = "float",
+        border = "double", -- options: "rounded", "single", "double", "solid", "shadow", "none", or true
+        width = 0.8,
+        height = 0.8,
       },
     },
     dashboard = {
