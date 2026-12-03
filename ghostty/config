@@ -3,15 +3,9 @@ font-size = 22
 font-feature = -calt
 font-feature = -liga
 font-feature = -dlig
-# Set the base font style to Bold (uses JetBrains Mono by default)
-font-style = Bold
-# Optional: Make actual bold text stand out even more (if your font supports it)
-font-style-bold = ExtraBold
-font-style-italic = Bold Italic
-font-style-bold-italic = ExtraBold Italic
 # Change font
-font-family = JetBrainsMono Nerd Font Bold
-font-family-bold = JetBrainsMono Nerd Font Bold
+font-family = JetBrainsMono Nerd Font
+font-style = Bold
 # theme
 theme = gruvbox-hard-dark.conf
 # window styles
