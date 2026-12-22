@@ -60,6 +60,7 @@ sif() { # search file contents with ripgrep + fzf (live, literal, recursive, cas
 
 # Exports
 export PATH="/Applications/Ghostty.app/Contents/MacOS:$PATH"
+export PATH="$PATH:$(go env GOPATH)/bin"
 export EDITOR=nvim
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm

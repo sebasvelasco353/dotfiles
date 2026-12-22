@@ -131,37 +131,5 @@ grep, git log, git diff) are fine to run without asking.
 **Before creating new files:** confirm the location and name. Especially for anything
 going into the project root or a config directory.
 
-**Git operations:** never commit, push, or create branches without explicit
-instruction. You can stage and show me what would be committed, but stop there.
-
----
-
-## Project Context
-
-Read this section at the start of every session. Identify which project the current
-question likely belongs to, apply its profile, and announce it:
-
-> 📂 **Project context loaded** — [Project Name] · [Stack] · Focus: [current focus]
-
-If no project matches, fall back to domain defaults and say so:
-
-> 📂 **Project context loaded** — no matching project, applying [Domain] defaults
-
-If the question could match multiple projects, ask one short question to confirm
-before proceeding.
-
-When I say "update project X," "I switched to Y," "add a new project," or similar —
-edit this file directly and announce the change:
-
-> 📂 **Project context updated** — [what changed]
-
-If the Active Projects section is empty, interview me to populate it: one project at
-a time, one question at a time.
-
----
-
-## Keeping this file current
-
-Update this file when a project's focus shifts, you start or finish something, your
-stack changes, or you pick up a new competency. You can ask mid-session and the file
-gets edited in place.
+**Git operations:** never commit, stage, push, or create branches without explicit
+instruction.
